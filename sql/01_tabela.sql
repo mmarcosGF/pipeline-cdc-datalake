@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS public.clientes_lake (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(120) NOT NULL,
+    email VARCHAR(150) UNIQUE NOT NULL,
+    cidade VARCHAR(100) NOT NULL,
+    estado CHAR(2) NOT NULL,
+    segmento VARCHAR(50) NOT NULL,
+    total_gasto NUMERIC(12, 2) NOT NULL DEFAULT 0.00,
+    criado_em TIMESTAMP NOT NULL DEFAULT NOW(),
+    atualizado_em TIMESTAMP NOT NULL DEFAULT NOW()
+);
